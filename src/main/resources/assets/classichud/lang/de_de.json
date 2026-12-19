@@ -1,0 +1,48 @@
+{
+	"modmenu.nameTranslation.classichud": "Classic HUD",
+	"modmenu.descriptionTranslation.classichud": "HUD-Zeilen im klassischen F3-Stil: Koordinaten, Umrechnung Nether/Overworld, FPS, Ping und Blickrichtung. Jede Zeile lässt sich frei platzieren.",
+
+	"classichud.hud.coords": "XYZ: %s %s %s",
+	"classichud.hud.nether": "NC: %s %s %s",
+	"classichud.hud.overworld": "OC: %s %s %s",
+	"classichud.hud.fps": "FPS: %s",
+	"classichud.hud.ping": "Ping: %s ms",
+	"classichud.hud.ping.unknown": "Ping: -",
+	"classichud.hud.facing": "Blick: %s (%s)",
+	"classichud.hud.pitch": "Neigung: %s°",
+
+	"classichud.dir.n": "N",
+	"classichud.dir.ne": "NO",
+	"classichud.dir.e": "O",
+	"classichud.dir.se": "SO",
+	"classichud.dir.s": "S",
+	"classichud.dir.sw": "SW",
+	"classichud.dir.w": "W",
+	"classichud.dir.nw": "NW",
+
+	"classichud.option.coords": "Koordinaten (XYZ)",
+	"classichud.option.nether_coords": "Nether (NC)",
+	"classichud.option.overworld_coords": "Overworld (OC)",
+	"classichud.option.fps": "FPS",
+	"classichud.option.ping": "Ping",
+	"classichud.option.facing": "Blickrichtung",
+	"classichud.option.pitch": "Neigung",
+	"classichud.option.dimension_aware": "NC/OC je Dimension",
+	"classichud.option.background": "Hintergrund",
+	"classichud.option.shadow": "Textschatten",
+	"classichud.option.hide_debug": "Bei F3 ausblenden",
+	"classichud.option.on": "An",
+	"classichud.option.off": "Aus",
+
+	"classichud.config.title": "Classic HUD",
+	"classichud.config.displays": "Anzeigen und Stil...",
+	"classichud.config.positions": "Positionen bearbeiten...",
+	"classichud.displays.title": "Classic HUD: Anzeigen",
+
+	"classichud.editor.title": "Classic HUD: Positionen",
+	"classichud.editor.help": "Ziehe die Zeilen mit der Maus an die gewünschte Stelle.",
+	"classichud.editor.help.keys": "Feinjustierung: Pfeiltasten (mit Umschalt 10 Pixel)",
+	"classichud.editor.reset": "Positionen zurücksetzen",
+	"classichud.editor.reset.confirm": "Wirklich zurücksetzen?",
+	"classichud.editor.empty": "Es ist noch keine Anzeige eingeschaltet."
+}

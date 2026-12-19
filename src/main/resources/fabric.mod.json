@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "classichud",
+	"version": "${version}",
+	"name": "Classic HUD",
+	"description": "Classic F3-style HUD lines: coordinates, Nether/Overworld conversion, FPS, ping and facing direction. Every line can be placed freely.",
+	"license": "CC0-1.0",
+	"icon": "assets/classichud/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.classichud.ClassicHud"
+		],
+		"modmenu": [
+			"dev.classichud.ModMenuIntegration"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"recommends": {
+		"modmenu": "*"
+	}
+}

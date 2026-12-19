@@ -1,0 +1,48 @@
+{
+	"modmenu.nameTranslation.classichud": "Classic HUD",
+	"modmenu.descriptionTranslation.classichud": "Classic F3-style HUD lines: coordinates, Nether/Overworld conversion, FPS, ping and facing direction. Every line can be placed freely.",
+
+	"classichud.hud.coords": "XYZ: %s %s %s",
+	"classichud.hud.nether": "NC: %s %s %s",
+	"classichud.hud.overworld": "OC: %s %s %s",
+	"classichud.hud.fps": "FPS: %s",
+	"classichud.hud.ping": "Ping: %s ms",
+	"classichud.hud.ping.unknown": "Ping: -",
+	"classichud.hud.facing": "Facing: %s (%s)",
+	"classichud.hud.pitch": "Pitch: %s°",
+
+	"classichud.dir.n": "N",
+	"classichud.dir.ne": "NE",
+	"classichud.dir.e": "E",
+	"classichud.dir.se": "SE",
+	"classichud.dir.s": "S",
+	"classichud.dir.sw": "SW",
+	"classichud.dir.w": "W",
+	"classichud.dir.nw": "NW",
+
+	"classichud.option.coords": "Coordinates (XYZ)",
+	"classichud.option.nether_coords": "Nether (NC)",
+	"classichud.option.overworld_coords": "Overworld (OC)",
+	"classichud.option.fps": "FPS",
+	"classichud.option.ping": "Ping",
+	"classichud.option.facing": "Facing",
+	"classichud.option.pitch": "Pitch",
+	"classichud.option.dimension_aware": "NC/OC by dimension",
+	"classichud.option.background": "Background",
+	"classichud.option.shadow": "Text shadow",
+	"classichud.option.hide_debug": "Hide with F3",
+	"classichud.option.on": "On",
+	"classichud.option.off": "Off",
+
+	"classichud.config.title": "Classic HUD",
+	"classichud.config.displays": "Displays and Style...",
+	"classichud.config.positions": "Edit Positions...",
+	"classichud.displays.title": "Classic HUD: Displays",
+
+	"classichud.editor.title": "Classic HUD: Positions",
+	"classichud.editor.help": "Drag the lines to where you want them.",
+	"classichud.editor.help.keys": "Fine tuning: arrow keys (hold Shift for 10 pixels)",
+	"classichud.editor.reset": "Reset Positions",
+	"classichud.editor.reset.confirm": "Really reset?",
+	"classichud.editor.empty": "No display is turned on yet."
+}
